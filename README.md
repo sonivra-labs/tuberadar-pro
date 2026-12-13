@@ -9,19 +9,28 @@ TubeRadar Pro is a standalone Windows desktop application designed to help creat
 
 ## Key Features (~22 Utilities Across 12 Tabs)
 
-* **18-Country Keyword Research:** Discover search terms, search demand signals, and keyword opportunities across 18 regional YouTube markets.
+* **18-Country Keyword Research:** Discover search terms and keyword opportunities across 18 regional YouTube markets.
 * **Competitor Research:** Analyze competing channels, upload patterns, and content strategies.
 * **Breakout Video Detection:** Spot videos outperforming channel averages to identify rising topics early.
 * **Transcript & Hidden-Tag Inspection:** Extract video transcripts and inspect metadata tags used by existing videos.
-* **SEO Auditing & Title Optimization:** Evaluate video metadata and refine titles for stronger search visibility and click appeal.
+* **SEO Auditing & Title Optimization:** Evaluate video metadata and refine titles for stronger search visibility.
 * **Thumbnail Safe-Zone Testing:** Preview how thumbnails display across desktop and mobile overlays before publishing.
+
+---
+
+## System Requirements
+
+* **Operating System:** Windows 10 or Windows 11 (64-bit)
+* **Internet Connection:** Active internet connection required
+* **API Access:** YouTube Data API v3 key (BYOK — Bring Your Own Key)
+* **Executable Size:** Approximately 36 MB
 
 ---
 
 ## Free 15-Day Trial & Licensing
 
-* **Free Trial:** TubeRadar Pro includes a full-featured **15-day free trial** with no activation key required. After 15 days, the trial expires and provides a direct link to purchase a commercial license.
-* **Commercial License:** **$39 one-time payment** (includes lifetime updates) via the [Official Gumroad Store](https://sonivralabs.gumroad.com/l/tuberadar-pro).
+* **Free Trial:** TubeRadar Pro includes a **15-day free trial** with no activation key required. After 15 days, the trial expires and provides a direct link to purchase a commercial license.
+* **Commercial License:** **$39 one-time payment** (includes lifetime updates, valid for **up to 2 Windows PCs**) via the [Official Gumroad Store](https://sonivralabs.gumroad.com/l/tuberadar-pro).
 * **Download:** Visit the [Releases page](https://github.com/sonivra-labs/tuberadar-pro/releases) and download the official `.zip` archive under **Assets**. *(Do not download GitHub's automatic "Source code" archives—they do not contain the application.)*
 
 ---
