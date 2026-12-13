@@ -14,7 +14,7 @@
 TubeRadar Pro is distributed as a ZIP package containing the application executable (~36 MB) and its supporting files.
 
 1. Go to the official [TubeRadar Pro Releases page](https://github.com/sonivra-labs/tuberadar-pro/releases).
-2. Under the latest release (**v2.3.5**), expand **Assets** if needed and download the official `v2.3.5` `.zip` archive.  
+2. Under the latest release (**v2.3.5**), expand **Assets** if needed and download **`TubeRadar Pro 2.3.5.zip`** *(Note: GitHub may replace spaces with dots in the downloaded filename, such as `TubeRadar.Pro.2.3.5.zip`)*.  
    *(Do not download GitHub's automatic "Source code (zip)" or "Source code (tar.gz)" files—they do not contain the application.)*
 3. Once downloaded, right-click the `.zip` file in Windows File Explorer and select **Extract All...**.
 4. Choose a permanent folder on your PC (for example, `C:\Users\YourName\Documents\TubeRadarPro`) and click **Extract**.  
