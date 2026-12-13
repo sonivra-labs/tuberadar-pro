@@ -22,11 +22,14 @@ TubeRadar Pro is distributed as a ZIP package containing the application executa
 
 ---
 
-## 3. First Launch & Setup
+## 3. First Launch, Built-In Guide & API Setup
 
 1. Open the extracted folder and double-click the **TubeRadar Pro** executable (`.exe`).
-2. **About Windows Defender SmartScreen:** TubeRadar Pro is currently distributed as an unsigned Windows executable by an independent publisher. Because it does not yet carry a commercial code-signing certificate, Windows Defender SmartScreen may display an *"Unknown publisher"* notice when you first open it. Verify that you downloaded the ZIP archive exclusively from official Sonivra Labs channels (`github.com/sonivra-labs` or `sonivralabs.gumroad.com`) before choosing whether to run unsigned software on your computer.
-3. **YouTube Data API v3 Key (BYOK):** TubeRadar Pro uses a Bring Your Own Key (BYOK) setup. Enter your YouTube Data API v3 key inside the application settings when prompted so the research tools can retrieve data.
+2. **About Windows Defender SmartScreen:** TubeRadar Pro is currently distributed as an unsigned Windows executable by an independent publisher. Because it does not yet carry a commercial code-signing certificate, Windows Defender SmartScreen may display an *"Unknown publisher"* notice when you first open it. Verify that you downloaded the ZIP archive exclusively from official Sonivra Labs channels (`github.com/sonivra-labs`, `sonivralabs.itch.io`, or `sonivralabs.gumroad.com`) before choosing whether to run unsigned software on your computer.
+3. **Built-In Guide Button (API Setup + Complete Feature Manual):** Click the **Guide** button in the top bar inside TubeRadar Pro for:
+   * **Step-by-Step BYOK Setup (YouTube Data API v3):** Clear instructions (including a Novice Handbook) showing exactly how to create your free Google Cloud YouTube Data API v3 key and paste it into the app (with 10,000 free daily units and a 3-slot backup key vault).
+   * **Every Feature & Definition Explained:** Plain-English definitions and usage steps for every utility across all 12 tabs.
+   * *(Note: 0-quota tools—18-Country Autocomplete, Live Title Hook & 60-Character Mobile Cutoff Tester, Thumbnail Safe-Zone Studio, and Multi-Language Transcript Extractor—work immediately without an API key.)*
 
 ---
 
