@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Sonivra Labs</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) file for TubeRadar Pro</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Sonivra Labs</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country />
+    <Company_WebSite_URL>https://sonivralabs.gumroad.com/l/tuberadar-pro</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Sonivra</Author_First_Name>
+      <Author_Last_Name>Labs</Author_Last_Name>
+      <Author_Email>sonivralabs@gmail.com</Author_Email>
+      <Contact_First_Name>Sonivra</Contact_First_Name>
+      <Contact_Last_Name>Labs</Contact_Last_Name>
+      <Contact_Email>sonivralabs@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>sonivralabs@gmail.com</Sales_Email>
+      <Support_Email>sonivralabs@gmail.com</Support_Email>
+      <General_Email>sonivralabs@gmail.com</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>TubeRadar Pro</Program_Name>
+    <Program_Version>2.3.5</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>13</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>39</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>USD</Program_Cost_Other_Code>
+    <Program_Cost_Other />
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>v2.3.5 release featuring 22 YouTube research utilities across 12 tabs, 0-quota tools, BYOK YouTube Data API v3 support, and a built-in Guide button.</Program_Change_Info>
+    <Program_Specific_Category>Internet</Program_Specific_Category>
+    <Program_Category_Class>Network &amp; Internet::Search/Lookup Tools</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or Windows 11 (64-bit), active internet connection</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>0</File_Size_Bytes>
+      <File_Size_K>0</File_Size_K>
+      <File_Size_MB>0</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>15</Expire_Count>
+      <Expire_Based_On>Days</Expire_Based_On>
+      <Expire_Other_Info>15-day auto-activated evaluation build</Expire_Other_Info>
+      <Expire_Month />
+      <Expire_Day />
+      <Expire_Year />
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>youtube, youtube seo, keyword research, youtube analytics, outlier finder, video marketing</Keywords>
+      <Char_Desc_45>Windows YouTube SEO &amp; keyword research suite</Char_Desc_45>
+      <Char_Desc_80>Standalone Windows YouTube keyword research, outlier finder &amp; SEO creator suite.</Char_Desc_80>
+      <Char_Desc_250>Windows desktop YouTube SEO, 18-country keyword research, and outlier finder by Sonivra Labs. Uses 0-quota tools plus your own free YouTube API key. 15-day evaluation build available; $39 one-time commercial license for 2 PCs.</Char_Desc_250>
+      <Char_Desc_450>TubeRadar Pro (v2.3.5) is a standalone Windows 10/11 YouTube research and creator intelligence suite by Sonivra Labs. It organizes 22 utilities across 12 tabs, pairing 0-quota tools with your own free Google YouTube Data API v3 key and a built-in Guide button. Includes a 15-day auto-activated evaluation build and a $39 one-time commercial license for up to 2 PCs.</Char_Desc_450>
+      <Char_Desc_2000>TubeRadar Pro (v2.3.5) is a standalone Windows 10 and Windows 11 (64-bit) YouTube research and creator intelligence suite developed by Sonivra Labs as a one-time desktop alternative to recurring monthly browser subscriptions.
+
+Licensing &amp; Editions:
+- Evaluation Build (v2.3.5): Auto-activates for 15 days with no activation key required so creators can test the workspace on Windows.
+- Paid Commercial Edition ($39 One-Time License for up to 2 Windows PCs, Activated with License Keys): Watch the unedited walkthrough video and purchase a commercial license at https://sonivralabs.gumroad.com/l/tuberadar-pro.
+
+Built-In Guide &amp; Local BYOK Architecture:
+- Click the built-in Guide button in the top bar inside the app for complete definitions and step-by-step usage instructions for every feature across all 12 tabs, plus a Novice Handbook showing how to create and connect your own free Google Cloud YouTube Data API v3 key (BYOK).
+- Zero-quota tools (18-Country YouTube Autocomplete Finder, Live Title Hook &amp; 60-Character Mobile Cutoff Tester, 16:9 &amp; 9:16 Thumbnail Safe-Zone Studio, and Multi-Language Transcript &amp; First-30-Second Hook Extractor) work immediately out of the box.
+
+22 Creator Utilities Across 12 Tabs:
+Includes Keywords Studio, Live VPH Velocity Tracker, Video Spy, SEO Studio, Outliers Hunter, Channel Spy &amp; @Handle Validator, Niche Leaders, Playlist Lab, Comments Miner, Global Country Trends, Thumbnails Safe-Zone Studio, and Live Quota Vault.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://sonivralabs.gumroad.com/l/tuberadar-pro</Application_Info_URL>
+      <Application_Order_URL>https://sonivralabs.gumroad.com/l/tuberadar-pro</Application_Order_URL>
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/sonivra-labs/tuberadar-pro/main/assets/01_Keywords_Tab.PNG</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/sonivra-labs/tuberadar-pro/main/assets/logo_240x240.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/sonivra-labs/tuberadar-pro/main/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/sonivra-labs/tuberadar-pro/releases/download/v2.3.5/TubeRadar.Pro.2.3.5.zip</Primary_Download_URL>
+      <Secondary_Download_URL>https://sonivralabs.itch.io/tuberadar-pro</Secondary_Download_URL>
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Evaluation build (v2.3.5) may be freely distributed in unmodified archive form. Commercial use beyond the 15-day evaluation period requires a paid license key from Sonivra Labs.</Distribution_Permissions>
+    <EULA>Standard End User License Agreement applies. Commercial license covers installation on up to 2 Windows PCs per license key.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
