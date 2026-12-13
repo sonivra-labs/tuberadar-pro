@@ -1,0 +1,37 @@
+END USER LICENSE AGREEMENT (EULA)
+TubeRadar Pro — Proprietary Desktop Software
+Publisher: Sonivra Labs
+
+IMPORTANT: PLEASE READ THIS AGREEMENT CAREFULLY BEFORE INSTALLING OR USING TUBERADAR PRO. BY DOWNLOADING, EXTRACTING, INSTALLING, OR RUNNING THIS SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT.
+
+1. OWNERSHIP AND PROPRIETARY RIGHTS
+TubeRadar Pro, including its compiled executables, supporting files, user interface design, branding, and documentation (collectively, the "Software"), is proprietary commercial software owned exclusively by Sonivra Labs. The Software is licensed, not sold, to you. All rights not expressly granted in this Agreement are reserved by Sonivra Labs.
+
+2. TRIAL LICENSE (15-DAY EVALUATION)
+Sonivra Labs grants you a limited, non-exclusive, non-transferable, revocable license to install and use the trial build of TubeRadar Pro on Windows 10 or Windows 11 (64-bit) solely for personal or internal evaluation purposes for a period of fifteen (15) days from first launch. Upon expiration of the 15-day trial period, continued use requires purchasing a commercial license.
+
+3. COMMERCIAL LICENSE (UP TO 2 PCS)
+Upon payment of the applicable one-time commercial license fee ($39 USD) through the official Sonivra Labs storefront (https://sonivralabs.gumroad.com/l/tuberadar-pro), Sonivra Labs grants you a personal, non-exclusive, non-transferable license to activate and use the Software on up to two (2) Windows 10 or Windows 11 (64-bit) computers owned or directly controlled by you.
+
+4. STRICT RESTRICTIONS
+You may NOT:
+(a) Redistribute, upload, host, mirror, or share the Software installer, ZIP archive, or application files on any website, file-sharing service, or third-party platform without prior written permission from Sonivra Labs;
+(b) Resell, rent, lease, sublicense, or commercially distribute the Software;
+(c) Share, publish, transfer, or give away your commercial license key to any other person or entity, or use one license key across more than two (2) computers;
+(d) Reverse engineer, decompile, disassemble, modify, patch, bypass trial or activation mechanisms, or attempt to derive the source code of the Software.
+
+5. THIRD-PARTY API SERVICES
+TubeRadar Pro operates using a user-supplied YouTube Data API v3 key (BYOK). You are solely responsible for obtaining, securing, and complying with Google's and YouTube's applicable terms of service and usage quotas for your own API key.
+
+6. UPDATES
+Commercial license holders receive access to standard software updates for TubeRadar Pro as made available by Sonivra Labs.
+
+7. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. THIRD-PARTY PLATFORM DATA AND SEARCH RESULTS MAY CHANGE AT ANY TIME WITHOUT NOTICE. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SONIVRA LABS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE.
+
+8. TERMINATION
+This license terminates automatically if you fail to comply with any term or restriction in this Agreement. Upon termination, you must cease all use of the Software and delete all copies in your possession.
+
+Official Publisher: Sonivra Labs
+Official Storefront: https://sonivralabs.gumroad.com/l/tuberadar-pro
+Official Repository: https://github.com/sonivra-labs/tuberadar-pro
