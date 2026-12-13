@@ -1,2 +1,47 @@
-# tuberadar-pro
-TubeRadar Pro — Windows desktop YouTube SEO, keyword research, and competitor analysis toolkit by Sonivra Labs.
+# TubeRadar Pro
+
+**Windows Desktop YouTube SEO, Keyword Research & Channel Intelligence Toolkit**  
+*Developed by [Sonivra Labs](https://github.com/sonivra-labs)*
+
+TubeRadar Pro is a standalone Windows desktop application designed to help creators, marketers, and channel managers research keywords, analyze competitors, audit video SEO, and test thumbnails from one workspace—without recurring monthly subscription fees.
+
+---
+
+## Key Features (~22 Utilities Across 12 Tabs)
+
+* **18-Country Keyword Research:** Discover search terms, search demand signals, and keyword opportunities across 18 regional YouTube markets.
+* **Competitor Research:** Analyze competing channels, upload patterns, and content strategies.
+* **Breakout Video Detection:** Spot videos outperforming channel averages to identify rising topics early.
+* **Transcript & Hidden-Tag Inspection:** Extract video transcripts and inspect metadata tags used by existing videos.
+* **SEO Auditing & Title Optimization:** Evaluate video metadata and refine titles for stronger search visibility and click appeal.
+* **Thumbnail Safe-Zone Testing:** Preview how thumbnails display across desktop and mobile overlays before publishing.
+
+---
+
+## Free 15-Day Trial & Licensing
+
+* **Free Trial:** TubeRadar Pro includes a full-featured **15-day free trial** with no activation key required. After 15 days, the trial expires and provides a direct link to purchase a commercial license.
+* **Commercial License:** **$39 one-time payment** (includes lifetime updates) via the [Official Gumroad Store](https://sonivralabs.gumroad.com/l/tuberadar-pro).
+* **Download:** Visit the [Releases page](https://github.com/sonivra-labs/tuberadar-pro/releases) and download the official `.zip` archive under **Assets**. *(Do not download GitHub's automatic "Source code" archives—they do not contain the application.)*
+
+---
+
+## Documentation & Legal
+
+* [Installation & First-Launch Guide](docs/installation.md)
+* [Changelog & Version History](CHANGELOG.md)
+* [End User License Agreement (EULA)](EULA.txt)
+
+---
+
+## Security & SmartScreen Notice
+
+TubeRadar Pro is proprietary commercial software distributed directly by Sonivra Labs. Because the executable is currently not signed with a commercial code-signing certificate, Windows Defender SmartScreen may display an "Unknown publisher" notice on first launch. Only download TubeRadar Pro from official Sonivra Labs links (`github.com/sonivra-labs` or `sonivralabs.gumroad.com`).
+
+---
+
+## Support
+
+For trial assistance, licensing questions, or bug reports:
+* Open a ticket on the [Issues tab](https://github.com/sonivra-labs/tuberadar-pro/issues) of this repository.
+* Contact us through our [Official Gumroad Page](https://sonivralabs.gumroad.com/l/tuberadar-pro).
