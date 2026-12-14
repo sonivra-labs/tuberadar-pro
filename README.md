@@ -1,9 +1,9 @@
-# TubeRadar Pro
+# TubeRadar Pro: Windows YouTube SEO & YouTube Optimization Suite
 
-**Windows Desktop YouTube SEO, Keyword Research & Channel Intelligence Toolkit**  
-*Developed by [Sonivra Labs](https://github.com/sonivra-labs)*
+**Windows Desktop YouTube SEO, YouTube Optimization & Keyword Research Toolkit**
+*Developed by [Sonivra Labs](https://github.com/sonivra-labs) | Official Page: https://sonivralabs.gumroad.com/l/tuberadar-pro*
 
-TubeRadar Pro is a standalone Windows desktop application designed to help creators, marketers, and channel managers research keywords, analyze competitors, audit video SEO, and test thumbnails from one workspace—without recurring monthly subscription fees.
+TubeRadar Pro is a standalone Windows desktop application built for YouTube SEO, YouTube optimization, keyword research, competitor analysis, and thumbnail testing from one local workspace without recurring monthly subscription fees.
 
 ---
 
